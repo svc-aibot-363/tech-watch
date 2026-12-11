@@ -1,0 +1,10 @@
+---
+title: "Our work with the Farm Bureau to support U.S. farmers"
+description: "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers."
+pubDate: 2026-12-10
+category: "IA"
+source: "Google AI Blog"
+link: "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+---
+
+We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.
